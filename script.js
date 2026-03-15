@@ -38,4 +38,26 @@ printFoodRecommendation("Chicken Wings");
 printFoodRecommendation("Any Peruvian Dish");
 printFoodRecommendation("Sushi");
 
+// Here's a list of 50 friends' favorite foods:
+let friendFavorites = [
+  "Pizza", "Sushi", "Pasta", "Falafel", "Burgers", "Ramen", "Pad Thai", "Curry", "Pho", "Nachos", "Gnocchi", "Donuts", "Steak", "Lasagna", "Biryani", "Tacos", "Croissant", "Churros", "Fried Rice", "Shawarma", "Miso Soup", "BBQ Ribs", "Hotpot", "Enchiladas", "Baklava", "Gyros", "Hummus", "Empanadas", "Pancakes", "Muffins", "Samosas", "Macarons", "Quiche", "Pierogi", "Arepas", "Okonomiyaki", "Ceviche", "Brisket", "Bao Buns", "Poutine", "Clam Chowder", "Fajitas", "Canelé", "Kimchi", "Tamales", "Omelette", "Biscuits", "Tempura", "Spring Rolls", "Crepes"
+  ];
+
+// 5. Print out only foods that have an "a" in the name. For example, "Pizza" would not be included, but "Donuts" would be.
+for (let food of friendFavorites) {
+  if (food.toLowerCase().includes("a")) {
+    console.log(food);
+    }
+}
+
+
+// 6. Store the result in an array called foodsWithA. Print out the array.
+let foodsWithA = friendFavorites.filter(food => food.toLowerCase().includes("a"));
+console.log(foodsWithA);
+
+
+
+// 7. Create a new array longFoodNames for foods with names longer than 6 characters.
+let longFoodNames = friendFavorites.filter(food => food.length > 6);
+
 
